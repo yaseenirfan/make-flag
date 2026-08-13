@@ -1,0 +1,78 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e9e7e7;
+} 
+
+/* Main Flag */
+.flag {
+    width: 900px;
+    height: 600px;
+    display: flex;
+}
+
+/* White strip on the left */
+.white-strip {
+    width: 25%;
+    height: 100%;
+    background-color: white;
+}
+
+/* Green part */
+.green-part {
+    width: 75%;
+    height: 100%;
+    background-color: #01411C;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Crescent */
+.crescent {
+    position: absolute;
+    width: 270px;
+    height: 270px;
+
+    background-color: white;
+    border-radius: 50%;
+
+    top: 170px;
+    left: 180px;
+}
+
+/* Green circle used to cut the crescent */
+.crescent::after {
+    content: "";
+
+    position: absolute;
+
+    width: 240px;
+    height: 240px;
+
+    background-color: #01411C;
+    border-radius: 50%;
+
+    top: -25px;
+    left: 55px;
+}
+
+/* Star */
+.star {
+    position: absolute;
+
+    color: white;
+    font-size: 95px;
+
+    top: 169px;
+    left: 395px;
+
+    line-height: 1;
+} */
